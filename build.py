@@ -61,7 +61,7 @@ def section(md, anchor):
     return out_
 
 text = lambda n: open(os.path.join(src, n), encoding='utf-8').read()
-mail = 'cromios.apps@gmail.com'
+mail = 'nopi.screentime@gmail.com'
 
 def language(code, lang, other, other_code, prefix, labels, docs):
     links = ''.join(f'<a class="pill" href="#{prefix}{k}">{v}</a>' for k, v in zip(('privacy', 'terms', 'support'), labels))
