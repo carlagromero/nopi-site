@@ -1,19 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nopi</title><style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:1.5rem;color:#222;background:#fff}
-h1{font-size:1.7rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}a{color:#1d6b3a}
-nav{display:flex;gap:1.5rem;flex-wrap:wrap}nav a{padding:.6rem 0}hr{margin:3rem 0;border:0;border-top:1px solid #ddd}</style></head>
+<title>Nopi: privacy, terms and support</title><style>
+:root{color-scheme:light;--sky:#CBEAF7;--ink:#17324D;--soft:#4D6478;--link:#0F6B43;--hill:#1F5F3B}
+*{box-sizing:border-box}
+html{background:var(--hill)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--sky);color:var(--ink);font:17px/1.6 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,sans-serif}
+.wrap{flex:1;width:100%;max-width:680px;margin:0 auto;padding:0 20px 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:20px}
+h1{font-size:2.1rem;margin:0}
+h2{font-size:1.7rem;line-height:1.25;margin:28px 0 4px}
+h3{font-size:1.2rem;line-height:1.35;margin:0 0 6px}
+a{color:var(--link);font-weight:700}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;background:#fff;color:var(--ink);text-decoration:none;border-radius:999px}
+nav{position:sticky;top:0;z-index:1;display:flex;gap:8px;padding:12px 0;background:var(--sky)}
+nav .pill{flex:1;padding:0 8px}
+.soft{color:var(--soft);margin-top:0}
+.card{background:#fff;border-radius:24px;padding:18px 20px;margin-top:14px}
+.card p,.card ul{margin:8px 0}
+ul{padding-left:1.2rem}
+li{margin:6px 0}
+h2{scroll-margin-top:72px}
+.hill{display:block;width:100%;height:70px;background:var(--sky)}
+#es{display:none}
+body:has(#es:target,#es :target) #es{display:block}
+body:has(#es:target,#es :target) #en{display:none}
+</style></head>
 <body>
-<nav><a href="#en">English</a><a href="#es">Español</a><a href="./">Nopi</a></nav>
-<main id="en">
-<h1>Nopi: Screen Time Guard</h1>
-<ul><li><a href="privacy/#en">Privacy Policy</a></li><li><a href="terms/#en">Terms of Use</a></li><li><a href="support/#en">Support</a></li></ul>
-</main>
-<hr>
-<section id="es" lang="es">
-<h1>Nopi: Screen Time Guard</h1>
-<ul><li><a href="privacy/#es">Política de privacidad</a></li><li><a href="terms/#es">Términos de uso</a></li><li><a href="support/#es">Soporte</a></li></ul>
-</section>
+<div class="wrap">
+<div id="es" lang="es">
+<header><h1>Nopi</h1><a class="pill" href="#en" lang="en">English</a></header>
+<nav><a class="pill" href="#es-privacy">Privacidad</a><a class="pill" href="#es-terms">Términos</a><a class="pill" href="#es-support">Soporte</a></nav>
+<h2 id="es-privacy">Política de privacidad de Nopi</h2>
+
+<p class="soft">Última actualización: 26 de diciembre de 2026</p>
+<p>Nopi bloquea las apps que eliges y te da minutos para abrirlas cuando caminas. No tiene cuentas, servidores, publicidad ni herramientas de análisis. <strong>No recopilamos tus datos.</strong> Lo que la app sabe se queda en tu iPhone.</p>
+<div class="card"><h3>Qué usa la app y para qué</h3>
+<ul><li><strong>Pasos de Salud de Apple.</strong> Con tu permiso, Nopi lee tu cantidad de pasos, y nada más, para calcular tus minutos, tu meta diaria y tu racha. Nunca escribe en Salud. No usamos datos de salud para publicidad ni marketing, y no los compartimos con nadie.</li><li><strong>Acceso a Tiempo en pantalla.</strong> Con tu permiso, Nopi le pide a iOS que bloquee las apps que eliges. iOS le entrega a la app códigos anónimos en lugar de los nombres, así que nunca sabemos cuáles son.</li><li><strong>Notificaciones.</strong> Solo en versiones anteriores a iOS 26.5, y solo para llevarte de una app bloqueada a Nopi.</li><li><strong>Lo que configuras en la app.</strong> El nombre de tu cachorro, la meta, los minutos, la racha y los ajustes se guardan en tu iPhone.</li></ul>
+</div>
+<div class="card"><h3>Copias de seguridad</h3>
+<p>Si haces copias de seguridad de tu iPhone en iCloud o en una computadora, lo que guarda Nopi puede formar parte de ellas. Apple las administra y tú las controlas. Nosotros no tenemos acceso.</p>
+</div>
+<div class="card"><h3>Cuánto tiempo se guarda y cómo borrarlo</h3>
+<p>Se queda en tu iPhone hasta que eliminas la app. No tenemos nada que borrar, porque no recibimos nada.</p>
+<p>Puedes retirar cada permiso cuando quieras:</p>
+<ul><li>Pasos: en la app Salud, en sus opciones de privacidad para apps.</li><li>Tiempo en pantalla y notificaciones: en Configuración de iOS, en la página de Nopi.</li></ul>
+</div>
+<div class="card"><h3>Menores</h3>
+<p>Nopi no recopila a sabiendas datos de nadie, tampoco de menores.</p>
+</div>
+<div class="card"><h3>Cambios</h3>
+<p>Si esta política cambia, publicaremos aquí la nueva versión con su fecha.</p>
+</div>
+<div class="card"><h3>Contacto</h3>
+<p>Carla Gabriela Romero<br><a href="mailto:cromios.apps@gmail.com">cromios.apps@gmail.com</a></p></div>
+<h2 id="es-terms">Términos de uso de Nopi</h2>
+
+<p class="soft">Última actualización: 26 de diciembre de 2026</p>
+<p>Al usar Nopi aceptas estos términos. Si no estás de acuerdo, no uses la app.</p>
+<div class="card"><h3>Qué hace Nopi</h3>
+<p>Nopi usa las herramientas de Tiempo en pantalla de Apple para bloquear las apps que eliges, y te da minutos para abrirlas cuando caminas. Es una ayuda para crear hábitos, no un servicio médico ni un control parental.</p>
+<p>El bloqueo depende de iOS y de los permisos que das. Puedes quitar esos permisos cuando quieras, y un cambio en iOS puede afectar cómo funciona la app. No bloquees apps que puedas necesitar en una emergencia.</p>
+</div>
+<div class="card"><h3>Camina con cuidado</h3>
+<p>Presta atención a tu entorno y camina dentro de tus límites. Si tienes dudas sobre tu salud, consulta a un profesional antes de cambiar tu actividad.</p>
+</div>
+<div class="card"><h3>Precio y minutos</h3>
+<p>Nopi es gratis. No tiene compras ni suscripciones. Los minutos que ganas en la app no tienen valor monetario, vencen como explica la app y no se pueden transferir.</p>
+</div>
+<div class="card"><h3>Uso de la app</h3>
+<p>Te damos una licencia personal e intransferible para usar Nopi en tus dispositivos Apple, según las reglas del App Store. El nombre, los dibujos y el código pertenecen a Carla Gabriela Romero.</p>
+</div>
+<div class="card"><h3>Responsabilidad</h3>
+<p>Trabajamos para que Nopi funcione bien, pero la ofrecemos tal como está y no podemos prometer que funcione siempre sin errores ni interrupciones. Hasta donde la ley lo permite, no respondemos por daños indirectos derivados de su uso. Nada de esto limita derechos que la ley no permite limitar.</p>
+</div>
+<div class="card"><h3>Apple</h3>
+<p>Estos términos son entre tú y Carla Gabriela Romero, no con Apple. Apple no responde por la app ni por su soporte, y puede hacer cumplir estos términos como tercero beneficiario.</p>
+</div>
+<div class="card"><h3>Cambios, ley y contacto</h3>
+<p>Si estos términos cambian, publicaremos aquí la nueva versión con su fecha. Se rigen por las leyes de la República Argentina, sin afectar tus derechos como consumidor donde vives.</p>
+<p>Carla Gabriela Romero<br><a href="mailto:cromios.apps@gmail.com">cromios.apps@gmail.com</a></p></div>
+<h2 id="es-support">Soporte</h2>
+<div class="card">
+<p>¿Tienes preguntas, problemas o ideas? Escríbenos a <a href="mailto:cromios.apps@gmail.com">cromios.apps@gmail.com</a>.</p>
+<p>Ayuda que nos cuentes tu modelo de iPhone, tu versión de iOS y qué pasó.</p></div>
+</div>
+<div id="en" lang="en">
+<header><h1>Nopi</h1><a class="pill" href="#es" lang="es">Español</a></header>
+<nav><a class="pill" href="#privacy">Privacy</a><a class="pill" href="#terms">Terms</a><a class="pill" href="#support">Support</a></nav>
+<h2 id="privacy">Nopi Privacy Policy</h2>
+
+<p class="soft">Last updated: December 26, 2026</p>
+<p>Nopi blocks the apps you choose and gives you minutes to open them when you walk. It has no accounts, no servers, no ads and no analytics. <strong>We do not collect your data.</strong> What the app knows stays on your iPhone.</p>
+<div class="card"><h3>What the app uses, and why</h3>
+<ul><li><strong>Steps from Apple Health.</strong> With your permission, Nopi reads your step count, and nothing else, to work out your minutes, your daily goal and your streak. It never writes to Apple Health. We do not use health data for advertising or marketing, and we do not share it with anyone.</li><li><strong>Screen Time access.</strong> With your permission, Nopi asks iOS to block the apps you choose. iOS gives the app anonymous codes instead of the names of those apps, so we never know which ones they are.</li><li><strong>Notifications.</strong> Only on versions earlier than iOS 26.5, and only to bring you from a blocked app back to Nopi.</li><li><strong>What you set in the app.</strong> Your puppy’s name, goal, minutes, streak and settings are saved on your iPhone.</li></ul>
+</div>
+<div class="card"><h3>Backups</h3>
+<p>If you back up your iPhone with iCloud or a computer, what Nopi saves may be part of that backup. Apple manages it and you control it. We have no access to it.</p>
+</div>
+<div class="card"><h3>How long it is kept, and how to delete it</h3>
+<p>It stays on your iPhone until you delete the app. We have nothing to delete, because we receive nothing.</p>
+<p>You can take back each permission at any time:</p>
+<ul><li>Steps: the Health app, in its privacy settings for apps.</li><li>Screen Time and notifications: iOS Settings, on Nopi’s page.</li></ul>
+</div>
+<div class="card"><h3>Children</h3>
+<p>Nopi does not knowingly collect data from anyone, including children.</p>
+</div>
+<div class="card"><h3>Changes</h3>
+<p>If this policy changes, we will publish the new version here with its date.</p>
+</div>
+<div class="card"><h3>Contact</h3>
+<p>Carla Gabriela Romero<br><a href="mailto:cromios.apps@gmail.com">cromios.apps@gmail.com</a></p></div>
+<h2 id="terms">Nopi Terms of Use</h2>
+
+<p class="soft">Last updated: December 26, 2026</p>
+<p>By using Nopi you accept these terms. If you do not agree, please do not use the app.</p>
+<div class="card"><h3>What Nopi does</h3>
+<p>Nopi uses Apple’s Screen Time tools to block the apps you choose, and gives you minutes to open them when you walk. It is a tool to help you build habits, not a medical service or a parental control.</p>
+<p>Blocking depends on iOS and on the permissions you give. You can remove those permissions at any time, and a change in iOS may affect how the app works. Do not block apps you may need in an emergency.</p>
+</div>
+<div class="card"><h3>Walk safely</h3>
+<p>Pay attention to your surroundings and walk within your limits. If you have doubts about your health, ask a professional before changing your activity.</p>
+</div>
+<div class="card"><h3>Price and minutes</h3>
+<p>Nopi is free. It has no purchases or subscriptions. Minutes earned in the app have no monetary value, expire as the app explains and cannot be transferred.</p>
+</div>
+<div class="card"><h3>Use of the app</h3>
+<p>We give you a personal, non-transferable license to use Nopi on your Apple devices, under the App Store rules. The name, the drawings and the code belong to Carla Gabriela Romero.</p>
+</div>
+<div class="card"><h3>Responsibility</h3>
+<p>We work to keep Nopi running well, but we offer it as it is and cannot promise that it will always work without errors or interruptions. As far as the law allows, we are not responsible for indirect damages from its use. Nothing here limits rights the law does not allow us to limit.</p>
+</div>
+<div class="card"><h3>Apple</h3>
+<p>These terms are between you and Carla Gabriela Romero, not Apple. Apple is not responsible for the app or its support, and may enforce these terms as a third-party beneficiary.</p>
+</div>
+<div class="card"><h3>Changes, law and contact</h3>
+<p>If these terms change, we will publish the new version here with its date. They are governed by the laws of the Argentine Republic, without affecting your rights as a consumer where you live.</p>
+<p>Carla Gabriela Romero<br><a href="mailto:cromios.apps@gmail.com">cromios.apps@gmail.com</a></p></div>
+<h2 id="support">Support</h2>
+<div class="card">
+<p>Questions, problems or ideas? Write to us at <a href="mailto:cromios.apps@gmail.com">cromios.apps@gmail.com</a>.</p>
+<p>It helps to include your iPhone model, your iOS version and what happened.</p></div>
+</div>
+</div>
+<svg class="hill" viewBox="0 0 390 70" preserveAspectRatio="none" aria-hidden="true"><path fill="#1F5F3B" d="M0 38C70 18 150 22 230 40S340 40 390 14V70H0Z"/></svg>
 </body>
 </html>
